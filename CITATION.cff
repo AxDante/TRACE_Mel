@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the preferred paper citation when using TRACE-Mel in research."
+title: TRACE-Mel
+type: software
+license: Apache-2.0
+repository-code: https://github.com/AxDante/TRACE_Mel
+url: https://arxiv.org/abs/2612.11371
+authors:
+  - family-names: Ku
+    given-names: Ping-Cheng
+preferred-citation:
+  type: article
+  title: "TRACE-Mel: a training-free multi-evidence AI framework for explainable and auditable melanoma assessment"
+  authors:
+    - family-names: Ku
+      given-names: Ping-Cheng
+    - family-names: Huang
+      given-names: Wei-Lun
+    - family-names: Argenziano
+      given-names: Giuseppe
+    - family-names: Tashayyod
+      given-names: Davood
+    - family-names: Armand
+      given-names: Mehran
+  journal: arXiv
+  year: 2026
+  url: https://arxiv.org/abs/2612.11371
+  identifiers:
+    - type: other
+      value: "arXiv:2612.11371"

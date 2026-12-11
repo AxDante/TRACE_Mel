@@ -1,0 +1,67 @@
+{
+  "purpose": "Study reference settings; executable defaults are defined by the channel scripts and VLM YAML configuration.",
+  "vlm": {
+    "model": "qwen3.6:latest",
+    "architecture": "qwen35moe",
+    "parameters": "36B",
+    "quantization": "Q4_K_M",
+    "temperature": 0.1,
+    "top_p": 0.9,
+    "num_predict": 8192,
+    "think": false,
+    "prompt": "config/prompts/iad_vlm_v2_snapshot.txt"
+  },
+  "arbiter": {
+    "model": "qwen3.6:latest",
+    "temperature": 0,
+    "num_predict": 8192,
+    "think": false,
+    "score": "Explicit melanoma-family probability; melanoma differential sum only when absent",
+    "profiles": {
+      "iad": "PH2 and DERM12345 reference anchors",
+      "ph2": "DERM12345 reference anchors",
+      "derm12345": "PH2 reference anchors"
+    }
+  },
+  "cnn": {
+    "folds": 5,
+    "tta_views": 8,
+    "aggregation": "Arithmetic mean of melanoma softmax probabilities",
+    "configurations": [
+      "4c_b5ns_1.5e_640_ext_15ep",
+      "9c_b4ns_2e_896_ext_15ep",
+      "9c_b4ns_448_ext_15ep-newfold",
+      "9c_b4ns_768_640_ext_15ep",
+      "9c_b4ns_768_768_ext_15ep",
+      "9c_b5ns_1.5e_640_ext_15ep",
+      "9c_b5ns_448_ext_15ep-newfold",
+      "9c_b6ns_448_ext_15ep-newfold",
+      "9c_b6ns_576_ext_15ep_oldfold",
+      "9c_b6ns_640_ext_15ep",
+      "9c_b7ns_1e_576_ext_15ep_oldfold",
+      "9c_b7ns_1e_640_ext_15ep",
+      "9c_nest101_2e_640_ext_15ep",
+      "9c_se_x101_640_ext_15ep"
+    ]
+  },
+  "retrieval": {
+    "image_encoder": "redlessone/DermLIP_ViT-B-16",
+    "text_encoder": "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "image_weight": 0.7,
+    "text_weight": 0.3,
+    "top_k": 25,
+    "score": "Unweighted melanoma fraction among returned neighbors"
+  },
+  "abcd": {
+    "asymmetry_method": "calibrated",
+    "calibration_pilot_images": 50,
+    "fov_diameter_mm": 20,
+    "diameter_input": "CSV diameter_mm when supplied; mask proxy otherwise"
+  },
+  "online_comparison_models": {
+    "openai": "gpt-5.4-nano-2026-03-17",
+    "anthropic": "claude-haiku-4-5-20251001",
+    "temperature": 0,
+    "max_output_tokens": 4096
+  }
+}

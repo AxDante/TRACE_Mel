@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Keep local inputs, downloaded weights and generated outputs out of Git.
+/work/
+/datasets/
+/assets/
+/embeddings/
+/models/
+/outputs/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Preparation-only material is not part of the public source tree.
+/release/
+/agent/

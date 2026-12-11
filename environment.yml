@@ -1,0 +1,32 @@
+name: tracem
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - pydensecrf=1.0rc3
+  - git
+  - pip
+  - pip:
+      # Preserve the Conda NumPy ABI used by pydensecrf during pip resolution.
+      - numpy==1.26.4
+      - torch==2.9.1
+      - torchvision==0.24.1
+      - pyyaml>=6
+      - pillow>=10
+      - opencv-python-headless>=4.8,<4.12
+      - scipy==1.17.0
+      - scikit-image>=0.22
+      - scikit-learn>=1.4
+      - matplotlib>=3.8
+      - open_clip_torch==3.2.0
+      - transformers>=4.40,<5
+      - huggingface_hub>=0.23
+      - safetensors>=0.4
+      - geffnet @ git+https://github.com/rwightman/gen-efficientnet-pytorch.git@771ce082b2ce6d033f55b3d47c1f77389ad3c180
+      - six==1.17.0
+      - pretrainedmodels==0.7.4
+      - resnest==0.0.5
+      - pymatting>=1.1
+      - ollama>=0.5.0

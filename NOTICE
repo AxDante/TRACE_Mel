@@ -1,0 +1,17 @@
+TRACE-Mel
+Copyright (c) 2026 Ping-Cheng Ku
+
+Original TRACE-Mel code is licensed under the Apache License, Version 2.0.
+This notice does not replace upstream licenses or extend the permissions of
+third-party material. See THIRD_PARTY_NOTICES.md, LICENSES/ and source headers.
+In particular, CutLER-derived adaptations retain CC BY-NC-SA-4.0 terms.
+
+Associated paper:
+Ping-Cheng Ku, Wei-Lun Huang, Giuseppe Argenziano, Davood Tashayyod and Mehran Armand.
+TRACE-Mel: a training-free multi-evidence AI framework for explainable and
+auditable melanoma assessment. arXiv:2612.11371, 2026.
+https://arxiv.org/abs/2612.11371
+
+Please cite this paper when using the software in research. CITATION.cff and
+the README provide citation metadata. This citation request is informational
+and does not add a publication-citation condition to Apache-2.0.

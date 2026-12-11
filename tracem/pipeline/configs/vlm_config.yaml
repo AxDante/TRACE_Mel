@@ -1,0 +1,25 @@
+vlm:
+  name: qwen3.6-ollama
+  family: ollama
+  model_id: qwen3.6:35b
+  host_env: TRACEM_OLLAMA_HOST
+  keep_alive: -1
+
+  model_overview:
+    parameter_size: "36B"
+    architecture: qwen35moe
+    quantization: Q4_K_M
+    context_length: 262144
+    thinking_capable: true
+    thinking_enabled: false
+    modalities: [vision, text]
+    image_resize: null
+
+  prompt_version: combined_iad_groundtruth_prompt_v2
+  # The preserved v2 snapshot includes its own complete XML-only prefix.
+  base_prompt_file: ../../../config/prompts/iad_vlm_v2_snapshot.txt
+
+  think: false
+  max_new_tokens: 8192
+  temperature: 0.1
+  top_p: 0.9
